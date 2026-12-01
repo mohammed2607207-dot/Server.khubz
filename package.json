@@ -1,0 +1,9 @@
+{
+  "name": "khobz-alabbas-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Online relay for Khobz Al-Abbas",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
